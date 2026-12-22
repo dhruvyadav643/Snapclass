@@ -1,14 +1,26 @@
-#utilities
+streamlit
+# Utilitites 
 numpy
 pandas
 
-#face recognition
-scikit_learn
-dlib-bin #face recognition
+# FACE RECOGNITION
+scikit-learn
+dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
-setuptools
+setuptools<70.0.0
+
+
 supabase
 bcrypt
+
+
+
 segno
 pillow
-streamlit
+
+
+
+librosa
+webrtcvad-wheels
+torch
+resemblyzer

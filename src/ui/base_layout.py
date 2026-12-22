@@ -15,8 +15,20 @@ def style_background_home():
                     }
 
                 .stApp div[data-testid="stColumn"] h2,
-                .stApp div[data-testid="stColumn"] h2 *{
+                .stApp div[data-testid="stColumn"] h2 *,
+                .stApp div[data-testid="stColumn"] h3,
+                .stApp div[data-testid="stColumn"] h4,
+                .stApp div[data-testid="stColumn"] p,
+                .stApp div[data-testid="stColumn"] label,
+                .stApp div[data-testid="stColumn"] [data-testid="stCaptionContainer"] {
                     color: #000000 !important;
+                }
+
+                .stApp div[data-testid="stColumn"] button,
+                .stApp div[data-testid="stColumn"] button *,
+                .stApp div[data-testid="stColumn"] button [data-testid="stMarkdownContainer"],
+                .stApp div[data-testid="stColumn"] button [data-testid="stMarkdownContainer"] * {
+                    color: #FFFFFF !important;
                 }
         </style>  
 
@@ -29,6 +41,38 @@ def style_background_dashboard():
 
                 .stApp {
                     background: #E0E3FF !important;
+                }
+
+                [data-testid="stMain"] h1, [data-testid="stMain"] h1 *,
+                [data-testid="stMain"] h2, [data-testid="stMain"] h2 *,
+                [data-testid="stMain"] h3, [data-testid="stMain"] h3 *,
+                [data-testid="stMain"] h4, [data-testid="stMain"] h4 *,
+                [data-testid="stMain"] label, [data-testid="stMain"] label *,
+                [data-testid="stMain"] [data-testid="stWidgetLabel"],
+                [data-testid="stMain"] [data-testid="stWidgetLabel"] *,
+                [data-testid="stMain"] [data-testid="stMarkdownContainer"],
+                [data-testid="stMain"] [data-testid="stMarkdownContainer"] *,
+                [data-testid="stMain"] [data-testid="stCaptionContainer"],
+                [data-testid="stMain"] [data-testid="stCaptionContainer"] * {
+                    color: #000000 !important;
+                }
+
+                [data-testid="stMain"] [data-testid="stAlertContainer"],
+                [data-testid="stMain"] [data-testid="stAlertContainer"] *,
+                [data-testid="stMain"] [data-testid="stAlertContainer"] [data-testid="stMarkdownContainer"],
+                [data-testid="stMain"] [data-testid="stAlertContainer"] [data-testid="stMarkdownContainer"] *,
+                [data-testid="stMain"] [data-testid="stAlertContainer"] p,
+                [data-testid="stMain"] [data-testid="stAlertContainer"] span {
+                    color: #FFFFFF !important;
+                }
+
+                [data-testid="stMain"] button,
+                [data-testid="stMain"] button *,
+                [data-testid="stMain"] button [data-testid="stMarkdownContainer"],
+                [data-testid="stMain"] button [data-testid="stMarkdownContainer"] *,
+                [data-testid="stMain"] button p,
+                [data-testid="stMain"] button span {
+                    color: #FFFFFF !important;
                 }
 
         </style>  
@@ -56,7 +100,7 @@ def style_base_layout():
             h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 3.5rem !important;
-                line-height:1.1 1important;
+                line-height:1.1 !important;
                 margin-bottom:0rem !important;
             }
                 
